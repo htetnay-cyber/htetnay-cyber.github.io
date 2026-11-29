@@ -246,6 +246,8 @@
     width: 100%;
     max-width: 900px;
     margin: 0 auto 40px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
     clear: both;
 }
 
@@ -255,9 +257,13 @@
     border-radius: 6px;
     padding: 12px 20px;
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 3px 6px rgba(0,0,0,0.16);
+    gap: 16px;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
 }
 
 .cert-info {
@@ -266,8 +272,14 @@
     gap: 12px;
     color: #c9d1d9;
     font-size: 0.95rem;
+    flex: 1;
+    min-width: 0;
 }
 
+.cert-item-row .btn-link {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
 .project-dropdown {
     margin-top: 15px;
 }
@@ -319,8 +331,8 @@
 </div>
             <!-- 2. အလှုပ်အခတ်ဖြင့် Glow ဖြစ်နေသော နာမည် -->
             <h1 class="animated-name">Nay Lin Aung</h1>
-            <h2>Junior Cybersecurity Specialist & System Administrator</h2>
-            <p class="bio">Passionate about Penetration Testing, SIEM Incident Response (ELK), and Linux System Hardening.</p>
+            <h2>Junior Cybersecurity Specialist & Penetration Tester/VA</h2>
+            <p class="bio">Passionate about Penetration Testing, SIEM Incident Response (ELK),Basic Bash scripting and Linux System Hardening.</p>
         </header>
 
         <h3 class="section-title">Core Qualifications & Certifications</h3>
@@ -387,8 +399,8 @@
         <details class="project-dropdown">
             <summary class="btn-link" style="cursor: pointer; list-style: none;">Start Projects &rarr;</summary>
             <div class="project-list">
-                <a href="linux-lab.pdf" target="_blank" class="sub-link">📁 Project 1: VM & Bash Automation</a>
-                <a href="linux-project2.pdf" target="_blank" class="sub-link">📁 Project 2: Network Configuration</a>
+                <a href="linux-lab.pdf" target="_blank" class="sub-link">📁 Project 1: Basic Linux commands</a>
+                <a href="linux-project2.pdf" target="_blank" class="sub-link">📁 Project 2: System & Network Configuration</a>
             </div>
         </details>
     </div>
@@ -414,8 +426,8 @@
     <details class="project-dropdown">
         <summary class="btn-link" style="cursor: pointer; list-style: none;">Start Projects &rarr;</summary>
         <div class="project-list">
-            <a href="bash-port-scanner.sh" target="_blank" class="sub-link">📁 Project 1: Port Check & Banner Script</a>
-            <a href="bash-automation.sh" target="_blank" class="sub-link">📁 Project 2: System Automation Script</a>
+            <a href="bash-port-scanner.sh" target="_blank" class="sub-link">📁 Project 1: Port Check & Basic Bash Script</a>
+           
         </div>
     </details>
 </div>
